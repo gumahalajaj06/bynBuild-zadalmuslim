@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - "-I/storage/emulated/0/SmartIDE/ZadAlmuslim/android"
+  CompilationDatabase: "/storage/emulated/0/SmartIDE/ZadAlmuslim/android"
